@@ -19,7 +19,7 @@ dependencies = [
     "sqlalchemy[asyncio]>=2.1,<2.2",
     "tzdata>=2026.6",
     "uuid-utils>=1.2,<2",
-    "uvicorn[standard]>=0.54,<0.55",
+    "uvicorn[standard]>=0.54,<0.56",
 ]
 
 [dependency-groups]
